@@ -17,13 +17,9 @@ from query_tools import (
 
 app = Flask(__name__)
 
-app.secret_key = os.environ.get("FLASK_SECRET_KEY")
-
-if not app.secret_key:
-    raise RuntimeError(
-        "Please set FLASK_SECRET_KEY before starting Flask."
-    )
-
+app.secret_key = os.environ.get(
+    "FLASK_SECRET_KEY"
+) or os.urandom(32).hex()
 app.config["SESSION_COOKIE_HTTPONLY"] = True
 app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
 
