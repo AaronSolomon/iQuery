@@ -1,14 +1,32 @@
-# Python
+# HTTPS certificates and private keys
+*.pem
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
 __pycache__/
 *.pyc
 
-# Logs
+# Virtual environments
+venv/
+.venv/
+
+# API keys and local credentials
+api_key.save
+
+# Local API credentials
+api_key
+api_key.save
+
+# Access logs
 access.log
 
-# API Keys
-api_key
+# Environment variables
 .env
+.env.*
 
-# Virtual Environment
-iQuery/
-venv/
+# Python cache
+__pycache__/
+*.pyc
